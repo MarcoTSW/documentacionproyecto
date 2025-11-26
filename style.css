@@ -6,7 +6,7 @@
 
 body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    background: linear-gradient(135deg, #2acf30 0%, #6236e4 100%);
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -15,20 +15,28 @@ body {
 }
 
 .container {
-    background: white;
+    background: rgb(41, 18, 80);
     max-width: 600px;
     width: 100%;
     padding: 40px;
     border-radius: 8px;
-    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 10px 40px rgba(245, 242, 242, 0.86);
 }
 
 h1 {
-    color: #1e3c72;
+    color: #fffcfc;
     text-align: center;
     margin-bottom: 30px;
     font-size: 32px;
     font-weight: 600;
+}
+
+p {
+    color: #dce1ea;
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 18px;
+    font-weight: 500;
 }
 
 h3 {
@@ -44,7 +52,7 @@ h3 {
 
 label {
     display: block;
-    color: #333;
+    color: #efeded;
     margin-bottom: 8px;
     font-weight: 500;
 }
